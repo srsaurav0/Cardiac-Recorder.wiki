@@ -1,0 +1,1 @@
+![enter measurements](https://github.com/srsaurav0/Cardiac-Recorder/blob/main/images/Page%206.png)
