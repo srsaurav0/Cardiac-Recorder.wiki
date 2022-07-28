@@ -1,0 +1,1 @@
+![home screen](https://github.com/srsaurav0/Cardiac-Recorder/blob/main/images/Page%202.png)
